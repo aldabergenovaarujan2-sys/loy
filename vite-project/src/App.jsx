@@ -1,7 +1,7 @@
 export default function App(){
   return(
     <div>
-      <p>qwerty</p>
+      <p>hello world</p>
       <h1>bugun hoshimlik qildim</h1>
     </div>
   )
